@@ -1,2 +1,4 @@
-ebc30d0 (HEAD -> main, origin/main, origin/HEAD) Task 1.1 checked that all style is correct
+cb980be (HEAD -> main) removed parameter
+55dd82d Task 1.2 updated log
+ebc30d0 (origin/main, origin/HEAD) Task 1.1 checked that all style is correct
 fb8bfe7 Initial commit
