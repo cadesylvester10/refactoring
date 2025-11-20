@@ -1,8 +1,9 @@
-f662e8a (HEAD -> main) Task 2.3 created helper method usd
+2fddd9a (HEAD -> main, origin/main, origin/HEAD) Task 2.4 split for loops and Replace Temp with Query
+f662e8a Task 2.3 created helper method usd
 4ba5f6d Task 2.2 created helper method getVolumeCredits
 5c19bf3 fixed numbers
 0bda178 Task 2.1 changing call to inline variable
 cb980be removed parameter
 55dd82d Task 1.2 updated log
-ebc30d0 (origin/main, origin/HEAD) Task 1.1 checked that all style is correct
+ebc30d0 Task 1.1 checked that all style is correct
 fb8bfe7 Initial commit
