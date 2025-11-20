@@ -1,4 +1,5 @@
-4ba5f6d (HEAD -> main) Task 2.2 created helper method getVolumeCredits
+f662e8a (HEAD -> main) Task 2.3 created helper method usd
+4ba5f6d Task 2.2 created helper method getVolumeCredits
 5c19bf3 fixed numbers
 0bda178 Task 2.1 changing call to inline variable
 cb980be removed parameter
